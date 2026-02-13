@@ -18,5 +18,7 @@ public class Main {
         int, double, boolean = Tipos primitivos (números inteiros, decimais e verdadeiro/falso)
         String - Tipo por referência
          */
+
+        System.out.println("Idade: " + idade);
     }
 }
